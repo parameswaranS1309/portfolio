@@ -1,0 +1,1308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Parameswaran S — Mechanical Engineer</title>
+  <meta name="description" content="Portfolio of Parameswaran S, Mechanical Engineer." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --subtle: #64748b;
+      --border: #e2e8f0;
+
+      /* Signature Colour Palette */
+      --navy: #0b132b;
+      --indigo: #4f46e5;
+      --teal: #0d9488;
+      --cyan: #0891b2;
+      --amber: #d97706;
+      --rose: #e11d48;
+      --emerald: #059669;
+
+      --max-w: 1080px;
+      --display: "Space Grotesk", -apple-system, BlinkMacSystemFont, sans-serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: var(--sans);
+      background: var(--bg);
+      color: var(--ink);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      line-height: 1.65;
+      font-size: 15.5px;
+      overflow-x: hidden;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      max-width: var(--max-w);
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ---------------- Top Navigation ---------------- */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(11, 19, 43, 0.88);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      color: #f8fafc;
+    }
+
+    .nav {
+      height: 66px;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 20px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 14px;
+      font-weight: 500;
+      color: #cbd5e1;
+    }
+
+    .nav-links a {
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: #38bdf8;
+    }
+
+    /* ---------------- Hero Banner ---------------- */
+    .hero-wrap {
+      position: relative;
+      background:
+        radial-gradient(circle at 15% 20%, rgba(79, 70, 229, 0.35), transparent 45%),
+        radial-gradient(circle at 85% 30%, rgba(13, 148, 136, 0.32), transparent 48%),
+        radial-gradient(circle at 55% 95%, rgba(217, 119, 6, 0.16), transparent 45%),
+        linear-gradient(135deg, #0b132b 0%, #111c3a 55%, #0f2537 100%);
+      color: #f8fafc;
+      padding: 80px 0 88px;
+      overflow: hidden;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.35fr 0.65fr;
+      gap: 48px;
+      align-items: center;
+    }
+
+    .role-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.14);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      color: #7dd3fc;
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: 0.02em;
+      margin-bottom: 18px;
+    }
+
+    /* Typing Heading */
+    .hero h1 {
+      font-family: var(--display);
+      font-size: clamp(2.5rem, 5vw, 3.7rem);
+      font-weight: 700;
+      line-height: 1.12;
+      min-height: 1.18em;
+      letter-spacing: -0.03em;
+      margin-bottom: 18px;
+    }
+
+    #typedName {
+      background: linear-gradient(95deg, #ffffff 35%, #bae6fd 80%, #a5b4fc 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .typing-cursor {
+      display: inline-block;
+      width: 3px;
+      height: 0.88em;
+      margin-left: 5px;
+      border-radius: 2px;
+      background: #38bdf8;
+      vertical-align: -0.08em;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.7);
+      animation: blinkCursor 0.85s step-end infinite;
+    }
+
+    @keyframes blinkCursor {
+      0%, 50% { opacity: 1; }
+      50.01%, 100% { opacity: 0; }
+    }
+
+    .hero-bio {
+      font-size: 16.5px;
+      color: #cbd5e1;
+      max-width: 56ch;
+      margin-bottom: 30px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 34px;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 600;
+      color: #ffffff;
+      background: linear-gradient(135deg, #2563eb, #0d9488);
+      box-shadow: 0 10px 25px -8px rgba(37, 99, 235, 0.65);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -8px rgba(13, 148, 136, 0.75);
+    }
+
+    .btn-glass {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 10px;
+      font-size: 14.5px;
+      font-weight: 500;
+      color: #e2e8f0;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(8px);
+      transition: background 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-glass:hover {
+      background: rgba(255, 255, 255, 0.15);
+      border-color: rgba(125, 211, 252, 0.5);
+    }
+
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+      padding-top: 22px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .stat-num {
+      font-family: var(--display);
+      font-size: 22px;
+      font-weight: 700;
+      color: #ffffff;
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 12.5px;
+      color: #94a3b8;
+    }
+
+    /* Portrait Card */
+    .portrait-wrap {
+      justify-self: end;
+      position: relative;
+    }
+
+    .portrait-ring {
+      padding: 5px;
+      border-radius: 22px;
+      background: linear-gradient(135deg, #38bdf8, #6366f1, #14b8a6);
+      box-shadow: 0 24px 50px -15px rgba(0, 0, 0, 0.55);
+      width: 265px;
+    }
+
+    .portrait-inner {
+      border-radius: 18px;
+      overflow: hidden;
+      aspect-ratio: 4 / 5;
+      background: #e2e8f0;
+    }
+
+    .portrait-inner img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 20%;
+      transform: scale(1.06);
+      display: block;
+    }
+
+    /* ---------------- Main Sections ---------------- */
+    section {
+      padding: 76px 0;
+    }
+
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      font-size: 12.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--indigo);
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-family: var(--display);
+      font-size: clamp(1.7rem, 3vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: -0.025em;
+      color: var(--ink);
+    }
+
+    /* Filter Pills */
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--indigo);
+      color: var(--indigo);
+    }
+
+    .filter-btn.is-active {
+      background: linear-gradient(135deg, #4f46e5, #0891b2);
+      border-color: transparent;
+      color: #ffffff;
+      box-shadow: 0 6px 16px -6px rgba(79, 70, 229, 0.55);
+    }
+
+    /* ---------------- Projects Grid ---------------- */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .project-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+      transition: transform 0.22s ease, box-shadow 0.22s ease, border-color 0.22s ease;
+    }
+
+    .project-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: var(--card-accent, linear-gradient(90deg, #4f46e5, #06b6d4));
+    }
+
+    .project-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 18px 36px -14px rgba(15, 23, 42, 0.14);
+      border-color: #cbd5e1;
+    }
+
+    .project-card.hidden {
+      display: none;
+    }
+
+    .accent-cyan { --card-accent: linear-gradient(90deg, #0891b2, #14b8a6); }
+    .accent-amber { --card-accent: linear-gradient(90deg, #f59e0b, #ea580c); }
+    .accent-indigo { --card-accent: linear-gradient(90deg, #4f46e5, #7c3aed); }
+    .accent-emerald { --card-accent: linear-gradient(90deg, #059669, #10b981); }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .card-org {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--subtle);
+    }
+
+    .badge {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+
+    .badge-cyan { background: #ecfeff; color: #0e7490; }
+    .badge-amber { background: #fffbeb; color: #b45309; }
+    .badge-indigo { background: #eef2ff; color: #4338ca; }
+    .badge-emerald { background: #ecfdf5; color: #047857; }
+
+    .project-card h3 {
+      font-family: var(--display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 10px;
+      color: var(--ink);
+    }
+
+    .project-desc {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .card-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid #f1f5f9;
+    }
+
+    .tag {
+      font-size: 12px;
+      font-weight: 500;
+      color: #334155;
+      background: #f1f5f9;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+
+    /* ---------------- Industrial Training ---------------- */
+    .alt-bg {
+      background: linear-gradient(180deg, #eef2ff 0%, #f0fdfa 100%);
+      border-top: 1px solid #e2e8f0;
+      border-bottom: 1px solid #e2e8f0;
+    }
+
+    .exp-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .exp-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: 0 8px 24px -12px rgba(15, 23, 42, 0.08);
+    }
+
+    .exp-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .exp-card h3 {
+      font-family: var(--display);
+      font-size: 1.2rem;
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .exp-role {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--teal);
+    }
+
+    .exp-date {
+      font-size: 12px;
+      font-weight: 600;
+      background: #f1f5f9;
+      color: #334155;
+      padding: 5px 10px;
+      border-radius: 8px;
+      white-space: nowrap;
+    }
+
+    .exp-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+
+    .exp-list li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--muted);
+    }
+
+    .exp-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #4f46e5, #0d9488);
+    }
+
+    /* ---------------- Skills ---------------- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .skill-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 24px;
+    }
+
+    .skill-box h3 {
+      font-family: var(--display);
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .skill-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+    }
+
+    .dot-indigo { background: var(--indigo); }
+    .dot-teal { background: var(--teal); }
+    .dot-amber { background: var(--amber); }
+    .dot-rose { background: var(--rose); }
+
+    .chip-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+    }
+
+    .chip {
+      font-size: 13.5px;
+      font-weight: 500;
+      padding: 6px 13px;
+      border-radius: 8px;
+      border: 1px solid transparent;
+    }
+
+    .chip-indigo { background: #eef2ff; color: #3730a3; border-color: #e0e7ff; }
+    .chip-teal { background: #f0fdfa; color: #115e59; border-color: #ccfbf1; }
+    .chip-amber { background: #fffbeb; color: #92400e; border-color: #fef3c7; }
+    .chip-rose { background: #fff1f2; color: #9f1239; border-color: #ffe4e6; }
+
+    /* ---------------- Education & Certifications ---------------- */
+    .cred-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 28px;
+      align-items: start;
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .edu-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--indigo);
+      border-radius: 14px;
+      padding: 22px;
+    }
+
+    .edu-card h3 {
+      font-family: var(--display);
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .edu-inst {
+      font-size: 14px;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    .edu-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .edu-pill {
+      background: #eef2ff;
+      color: #4338ca;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .cert-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .cert-card:hover {
+      border-color: #94a3b8;
+      transform: translateX(3px);
+    }
+
+    .cert-title {
+      font-weight: 600;
+      font-size: 15px;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .cert-sub {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .cert-verify {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #0e7490;
+      background: #ecfeff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      white-space: nowrap;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+
+    .cert-verify:hover {
+      background: #0891b2;
+      color: #ffffff;
+    }
+
+    /* ---------------- Contact Banner ---------------- */
+    .contact-banner {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(13, 148, 136, 0.35), transparent 50%),
+        linear-gradient(135deg, #0b132b 0%, #1e1b4b 100%);
+      color: #f8fafc;
+      border-radius: 22px;
+      padding: 44px;
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .contact-banner h2 {
+      color: #ffffff;
+      margin-bottom: 10px;
+    }
+
+    .contact-banner p {
+      color: #cbd5e1;
+      font-size: 15px;
+      max-width: 44ch;
+    }
+
+    .contact-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      padding: 13px 16px;
+      border-radius: 12px;
+      font-size: 14.5px;
+      transition: background 0.2s ease;
+    }
+
+    .contact-item:hover {
+      background: rgba(255, 255, 255, 0.14);
+    }
+
+    .contact-label {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #7dd3fc;
+    }
+
+    .copy-btn {
+      font-family: var(--sans);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 10px;
+      border-radius: 6px;
+      border: 1px solid rgba(125, 211, 252, 0.4);
+      background: rgba(56, 189, 248, 0.15);
+      color: #e0f2fe;
+      cursor: pointer;
+    }
+
+    .copy-btn:hover {
+      background: #38bdf8;
+      color: #0b132b;
+    }
+
+    footer {
+      text-align: center;
+      padding: 28px 0 38px;
+      font-size: 13.5px;
+      color: var(--subtle);
+    }
+
+    /* Reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* ---------------- Responsive ---------------- */
+    @media (max-width: 880px) {
+      .hero-grid,
+      .projects-grid,
+      .exp-grid,
+      .skills-grid,
+      .cred-grid,
+      .contact-banner {
+        grid-template-columns: 1fr;
+      }
+
+      .portrait-wrap {
+        order: -1;
+        justify-self: start;
+      }
+
+      .portrait-ring {
+        width: 190px;
+      }
+    }
+
+    @media (max-width: 600px) {
+      .hero-wrap {
+        padding: 52px 0 60px;
+      }
+
+      section {
+        padding: 56px 0;
+      }
+
+      .nav {
+        justify-content: center;
+      }
+
+      .nav-links {
+        gap: 14px;
+        font-size: 13px;
+      }
+
+      .contact-banner {
+        padding: 28px 22px;
+      }
+
+      .cert-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header>
+    <div class="container nav">
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#projects">Projects</a>
+        <a href="#training">Training</a>
+        <a href="#skills">Skills</a>
+        <a href="#credentials">Credentials</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <div id="top" class="hero-wrap">
+    <div class="container hero-grid">
+      <div class="hero">
+        <div class="role-pill">Mechanical Engineer</div>
+        <h1 aria-label="Parameswaran S">
+          <span id="typedName"></span><span class="typing-cursor" aria-hidden="true"></span>
+        </h1>
+        <p class="hero-bio">
+          Final-year Mechanical Engineering student at Alagappa Chettiar Government College of Engineering &amp; Technology, Karaikudi. Building practical solutions across data center cooling, thermal energy storage, stealth nanocomposite coatings, industrial manufacturing, and applied machine learning.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="btn-primary">Explore Projects</a>
+          <a href="https://linkedin.com/in/paramesh1309" target="_blank" rel="noopener noreferrer" class="btn-glass">LinkedIn ↗</a>
+          <a href="#contact" class="btn-glass">Get in Touch</a>
+        </div>
+
+        <div class="hero-stats">
+          <div>
+            <div class="stat-num">8.6 / 10</div>
+            <div class="stat-label">B.E. Mechanical CGPA</div>
+          </div>
+          <div>
+            <div class="stat-num">6+</div>
+            <div class="stat-label">National &amp; State Projects</div>
+          </div>
+          <div>
+            <div class="stat-num">2</div>
+            <div class="stat-label">In-Plant Internships</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait-ring">
+          <div class="portrait-inner">
+            <img src="passport.jpeg" alt="Parameswaran S" />
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Selected Work</div>
+          <h2>Projects &amp; Competitions</h2>
+        </div>
+
+        <div class="filters" role="group" aria-label="Filter projects">
+          <button class="filter-btn is-active" data-filter="all">All</button>
+          <button class="filter-btn" data-filter="thermal">Thermal &amp; Cooling</button>
+          <button class="filter-btn" data-filter="materials">Materials &amp; Auto</button>
+          <button class="filter-btn" data-filter="ai">AI Systems</button>
+        </div>
+      </div>
+
+      <div class="projects-grid">
+        <!-- Techgium 10th Edition -->
+        <article class="project-card accent-cyan reveal" data-category="thermal">
+          <div>
+            <div class="card-top">
+              <span class="card-org">L&amp;T Techgium · 10th Edition (2026)</span>
+              <span class="badge badge-cyan">Ongoing</span>
+            </div>
+            <h3>Passive Two-Phase Cooling Architecture for AI Data Centers</h3>
+            <p class="project-desc">
+              Developing a zero-water, zero-pump two-phase thermosiphon cooling system for high-power data center chips, pairing a copper evaporator cold plate and polyacrylic acid–graphite hydrogel dielectric matrix with a thermo-responsive PNIPAm-coated rooftop condenser.
+            </p>
+          </div>
+          <div class="card-tags">
+            <span class="tag">Data Centers</span>
+            <span class="tag">Thermal &amp; CFD</span>
+            <span class="tag">L&amp;T Technology Services</span>
+          </div>
+        </article>
+
+        <!-- SIH 2026 Milk Can -->
+        <article class="project-card accent-cyan reveal" data-category="thermal">
+          <div>
+            <div class="card-top">
+              <span class="card-org">Smart India Hackathon (2026)</span>
+              <span class="badge badge-cyan">Thermal Design</span>
+            </div>
+            <h3>Off-Grid Passive Cooling Milk Can System</h3>
+            <p class="project-desc">
+              Engineered a 40-litre food-grade HDPE milk can with a three-layer thermal coating (rutile TiO<sub>2</sub>, polyurethane insulation, polyolefin adhesive) and internal hydrogel cooling tubes to chill raw milk for off-grid transit, validated via a custom Python heat-transfer simulation.
+            </p>
+          </div>
+          <div class="card-tags">
+            <span class="tag">Dairy Cold Chain</span>
+            <span class="tag">Heat Transfer</span>
+            <span class="tag">Python Simulation</span>
+          </div>
+        </article>
+
+        <!-- Techgium 9th Edition -->
+        <article class="project-card accent-amber reveal" data-category="materials">
+          <div>
+            <div class="card-top">
+              <span class="card-org">L&amp;T Techgium · 9th Edition (2026)</span>
+              <span class="badge badge-amber">Advanced 3/4 Rounds</span>
+            </div>
+            <h3>Zero-Emission Hybrid Solar-Powered Cabin Cooling System</h3>
+            <p class="project-desc">
+              Designed a sustainable hybrid cabin-cooling system for parked vehicles combining Phase Change Material (PCM) passive cooling with solar-powered active cooling to lower interior temperatures without engine load.
+            </p>
+          </div>
+          <div class="card-tags">
+            <span class="tag">Role: Designer</span>
+            <span class="tag">Automotive</span>
+            <span class="tag">ID: TG0909386</span>
+          </div>
+        </article>
+
+        <!-- SIH 2025 RAM Coating -->
+        <article class="project-card accent-indigo reveal" data-category="materials">
+          <div>
+            <div class="card-top">
+              <span class="card-org">Smart India Hackathon · National Finals (2025)</span>
+              <span class="badge badge-indigo">Runner-Up</span>
+            </div>
+            <h3>Multilayer Nanocomposite Radar-Absorbing Material (RAM) Coating</h3>
+            <p class="project-desc">
+              Co-developed a three-layer spray-applied RAM coating system (epoxy primer, graphene–CNT–Fe<sub>3</sub>O<sub>4</sub> nanocomposite mid-layer, and polyurethane topcoat) for radar-absorbing defence stealth applications.
+            </p>
+          </div>
+          <div class="card-tags">
+            <span class="tag">Role: Researcher</span>
+            <span class="tag">Defense Stealth</span>
+            <span class="tag">Team: Smart Hackers_01</span>
+          </div>
+        </article>
+
+        <!-- TN IMPACT -->
+        <article class="project-card accent-amber reveal" data-category="thermal">
+          <div>
+            <div class="card-top">
+              <span class="card-org">TN IMPACT · State Level Competition (2025)</span>
+              <span class="badge badge-amber">Winner</span>
+            </div>
+            <h3>Solar Water Heater with PCM-Based Thermal Energy Storage</h3>
+            <p class="project-desc">
+              Designed and developed a solar water heating system integrated with Phase Change Materials (PCM) to retain thermal energy for extended hot-water availability beyond peak sunlight hours.
+            </p>
+          </div>
+          <div class="card-tags">
+            <span class="tag">Role: Researcher</span>
+            <span class="tag">Thermal Storage</span>
+            <span class="tag">State Level</span>
+          </div>
+        </article>
+
+        <!-- Thiran Innovation -->
+        <article class="project-card accent-emerald reveal" data-category="ai">
+          <div>
+            <div class="card-top">
+              <span class="card-org">Thiran Innovation · College Level (2025)</span>
+              <span class="badge badge-emerald">Winner</span>
+            </div>
+            <h3>Smart Accident Detection and Emergency Response System</h3>
+            <p class="project-desc">
+              Developed an AI-based accident detection and emergency response pipeline for real-time identification of road accidents and rapid automated alert coordination.
+            </p>
+          </div>
+          <div class="card-tags">
+            <span class="tag">AI Workflow</span>
+            <span class="tag">AI Agent Training</span>
+            <span class="tag">Road Safety</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Industrial Training -->
+  <section id="training" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Shop-Floor Exposure</div>
+          <h2>Industrial In-Plant Training</h2>
+        </div>
+      </div>
+
+      <div class="exp-grid">
+        <article class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3>Yamaha Motor India Private Limited</h3>
+              <div class="exp-role">Intern — Casting Department · Sriperumbudur</div>
+            </div>
+            <span class="exp-date">June 2026</span>
+          </div>
+          <ul class="exp-list">
+            <li>Hands-on experience in die casting, deburring, machining, and quality inspection of automotive components.</li>
+            <li>Observed manufacturing processes, production planning, and quality control practices in an industrial environment.</li>
+          </ul>
+        </article>
+
+        <article class="exp-card reveal">
+          <div class="exp-header">
+            <div>
+              <h3>NLC India Limited</h3>
+              <div class="exp-role">Intern — Mining Department · Neyveli</div>
+            </div>
+            <span class="exp-date">June 2025</span>
+          </div>
+          <ul class="exp-list">
+            <li>Practical exposure to opencast lignite mining operations, heavy machinery, and material handling systems.</li>
+            <li>Learned mining workflows, industrial safety protocols, and large-scale operational processes.</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Capabilities</div>
+          <h2>Technical Skills &amp; Core Focus</h2>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-box reveal">
+          <h3><span class="skill-dot dot-indigo"></span>Engineering Software</h3>
+          <div class="chip-group">
+            <span class="chip chip-indigo">SolidWorks</span>
+            <span class="chip chip-indigo">ANSYS</span>
+            <span class="chip chip-indigo">CATIA</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal">
+          <h3><span class="skill-dot dot-teal"></span>Programming &amp; AI</h3>
+          <div class="chip-group">
+            <span class="chip chip-teal">Python</span>
+            <span class="chip chip-teal">SQL</span>
+            <span class="chip chip-teal">Machine Learning</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal">
+          <h3><span class="skill-dot dot-amber"></span>Core Mechanical Engineering</h3>
+          <div class="chip-group">
+            <span class="chip chip-amber">Strength of Materials</span>
+            <span class="chip chip-amber">Design of Machine Elements</span>
+            <span class="chip chip-amber">Fluid Mechanics</span>
+            <span class="chip chip-amber">Manufacturing Processes</span>
+          </div>
+        </div>
+
+        <div class="skill-box reveal">
+          <h3><span class="skill-dot dot-rose"></span>Strengths</h3>
+          <div class="chip-group">
+            <span class="chip chip-rose">Multidisciplinary Problem-Solving</span>
+            <span class="chip chip-rose">Technical Documentation &amp; Patent Research</span>
+            <span class="chip chip-rose">Team Leadership Under Time Pressure</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education & Certifications -->
+  <section id="credentials" class="alt-bg">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <div class="section-kicker">Background</div>
+          <h2>Education &amp; Certifications</h2>
+        </div>
+      </div>
+
+      <div class="cred-grid">
+        <!-- Education -->
+        <div class="stack">
+          <div class="edu-card reveal">
+            <h3>B.E. Mechanical Engineering</h3>
+            <div class="edu-inst">Alagappa Chettiar Government College of Engineering &amp; Technology (ACGCET), Karaikudi</div>
+            <div class="edu-meta">
+              <span class="edu-pill">Expected 2027</span>
+              <span class="edu-pill">CGPA: 8.6 / 10</span>
+            </div>
+          </div>
+
+          <div class="edu-card reveal">
+            <h3>Higher Secondary School (HSC — CBSE)</h3>
+            <div class="edu-inst">RS Krishnan Higher Secondary School</div>
+            <div class="edu-meta">
+              <span class="edu-pill">2022 – 2023</span>
+              <span class="edu-pill">84%</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Certifications -->
+        <div class="stack">
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-title">IIoT, AI, and ML in Manufacturing</div>
+              <div class="cert-sub">Industrial IoT, artificial intelligence, and machine learning in manufacturing systems</div>
+            </div>
+          </div>
+
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-title">Introduction to Machine Learning (ML)</div>
+              <div class="cert-sub">AI For Better Life · Nov 14, 2026 · ID: AIBL-IML-DK9JMW24HTCASGQRBY</div>
+            </div>
+            <a class="cert-verify" href="https://aiforbetterlife.org/verify" target="_blank" rel="noopener noreferrer">Verify ↗</a>
+          </div>
+
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-title">Introduction to AI</div>
+              <div class="cert-sub">Google (Coursera) · Aug 12, 2026 · ID: MNPES4CMMH5S</div>
+            </div>
+            <a class="cert-verify" href="https://coursera.org/verify/MNPES4CMMH5S" target="_blank" rel="noopener noreferrer">Verify ↗</a>
+          </div>
+
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-title">SolidWorks &amp; CATIA Product Design Training</div>
+              <div class="cert-sub">TVS Motor Company · Practical CAD modelling and product design</div>
+            </div>
+          </div>
+
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-title">Junior Software Developer Training</div>
+              <div class="cert-sub">National Institute of Technology (NIT), Tiruchirappalli</div>
+            </div>
+          </div>
+
+          <div class="cert-card reveal">
+            <div>
+              <div class="cert-title">Six Sigma Principles and Tools</div>
+              <div class="cert-sub">Process improvement and quality control fundamentals</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-banner reveal">
+        <div>
+          <h2>Let’s Connect</h2>
+          <p>
+            Open to Graduate Engineer Trainee (GET) roles, R&amp;D internships, and mechanical engineering collaborations in thermal design, manufacturing, and automotive systems.
+          </p>
+        </div>
+
+        <div class="contact-cards">
+          <div class="contact-item">
+            <div>
+              <div class="contact-label">Email</div>
+              <a href="mailto:parameswaran15678@gmail.com">parameswaran15678@gmail.com</a>
+            </div>
+            <button type="button" class="copy-btn" id="copyEmail">Copy</button>
+          </div>
+
+          <a class="contact-item" href="tel:+919159312162">
+            <div>
+              <div class="contact-label">Phone</div>
+              <div>+91 91593 12162</div>
+            </div>
+            <span>↗</span>
+          </a>
+
+          <a class="contact-item" href="https://linkedin.com/in/paramesh1309" target="_blank" rel="noopener noreferrer">
+            <div>
+              <div class="contact-label">LinkedIn</div>
+              <div>linkedin.com/in/paramesh1309</div>
+            </div>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      &copy; Parameswaran S
+    </div>
+  </footer>
+
+  <script>
+    // Typing animation for hero name
+    const fullName = "Parameswaran S";
+    const typedEl = document.getElementById("typedName");
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (prefersReducedMotion) {
+      typedEl.textContent = fullName;
+    } else {
+      let idx = 0;
+      const typeSpeed = 95; // ms per character (lower = faster)
+      setTimeout(function typeNext() {
+        if (idx < fullName.length) {
+          typedEl.textContent += fullName.charAt(idx);
+          idx++;
+          setTimeout(typeNext, typeSpeed);
+        }
+      }, 220);
+    }
+
+    // Project category filtering
+    const filterBtns = document.querySelectorAll(".filter-btn");
+    const cards = document.querySelectorAll(".project-card");
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        filterBtns.forEach((b) => b.classList.remove("is-active"));
+        btn.classList.add("is-active");
+        const filter = btn.dataset.filter;
+        cards.forEach((card) => {
+          const match = filter === "all" || card.dataset.category === filter;
+          card.classList.toggle("hidden", !match);
+        });
+      });
+    });
+
+    // Copy email
+    const copyBtn = document.getElementById("copyEmail");
+    copyBtn.addEventListener("click", async () => {
+      try {
+        await navigator.clipboard.writeText("parameswaran15678@gmail.com");
+        copyBtn.textContent = "Copied";
+        setTimeout(() => (copyBtn.textContent = "Copy"), 1800);
+      } catch {
+        copyBtn.textContent = "Copy manually";
+      }
+    });
+
+    // Scroll reveal animation
+    const revealEls = document.querySelectorAll(".reveal");
+    const revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1 }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+
+    // Active navigation highlight
+    const sections = document.querySelectorAll("section[id]");
+    const navLinks = document.querySelectorAll(".nav-links a");
+    const navObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((link) => {
+              link.classList.toggle("active", link.getAttribute("href") === `#${entry.target.id}`);
+            });
+          }
+        });
+      },
+      { rootMargin: "-35% 0px -55% 0px" }
+    );
+    sections.forEach((sec) => navObserver.observe(sec));
+  </script>
+</body>
+</html>
